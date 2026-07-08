@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset (biasanya besar, tidak perlu diunggah ke GitHub)
+data/train/
+data/valid/
+data/test/
+
+# Hasil training & bobot model (besar, opsional di-upload terpisah / Git LFS)
+models/*/weights/
+models/*/*.png
+models/*/*.csv
+
+# Hasil deteksi
+results/predict*/
+
+# OS/Editor
+.DS_Store
+.idea/
+.vscode/

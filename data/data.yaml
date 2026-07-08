@@ -1,0 +1,15 @@
+# Konfigurasi dataset untuk training YOLO
+# Sesuaikan path di bawah ini setelah dataset kamu diletakkan di folder data/
+
+path: ./data # folder root dataset
+train: train/images # folder gambar untuk training
+val: valid/images # folder gambar untuk validasi
+test: test/images # folder gambar untuk testing (opsional)
+
+# Jumlah kelas
+nc: 2
+
+# Nama kelas (urutan index harus sesuai dengan label .txt hasil anotasi)
+names:
+  0: organik
+  1: anorganik
